@@ -1,0 +1,10 @@
+accelerate
+bitsandbytes
+huggingface_hub
+immutabledict
+sentencepiece
+torch
+torchaudio
+torchvision
+transformers
+transformers,
